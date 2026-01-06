@@ -1,8 +1,6 @@
-# 🏦 Bay Street: Real-Time Financial Fraud Detection System
+# 🏦Financial Fraud Detection System
 
 **Project Type:** End-to-End Data Engineering & MLOps  
-**Target Audience:** Canadian Financial Institutions (RBC, TD, Scotiabank, CIBC, BMO)  
-**Core Competency:** Medallion Architecture, Real-time Streaming, Handling Class Imbalance
 
 ---
 
