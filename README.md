@@ -46,7 +46,8 @@ I developed a **Databricks AI/BI Dashboard** to provide a "command center" for f
 * **Capital Exposure:** Visualizes the dollar amount currently at risk by transaction type (e.g., Transfer vs. Cash Out).
 * **Operational Monitoring:** Tracks model performance and transaction volume trends.
 
----
+---<img width="2320" height="782" alt="Screenshot 2026-01-05 at 11 43 12 PM" src="https://github.com/user-attachments/assets/a05d2852-695a-4486-9099-e2e94b84efd2" />
+
 
 ## 🛠️ Tech Stack
 | Category | Technology |
